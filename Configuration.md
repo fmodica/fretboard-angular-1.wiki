@@ -55,10 +55,4 @@ Any property that has a corresponding "set" function in the <a href="https://git
 $scope.config.numFrets = 24;
 ```
 
-Note that the directive is watching references on the config object, so if you want to update an object or an array you should place an entirely new one on the config.
-
-Destroy your fretboard by setting the config to null:
-
-``` 
-$scope.config = null;
-```
+Note that the directive is watching references on the config object, so if you want to update an array you should place an entirely new one on the config.
